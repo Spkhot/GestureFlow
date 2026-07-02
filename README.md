@@ -77,8 +77,9 @@ To configure GestureFlow to start automatically and silently when Windows boots:
 3. Right-click, select **New -> Shortcut**.
 4. In the location path, copy and paste this command (including quotes):
    ```cmd
-   "E:\Me\new\gesture-flow\.venv\Scripts\pythonw.exe" "E:\Me\new\gesture-flow\main.py"
+   "C:\path\to\gesture-flow\.venv\Scripts\pythonw.exe" "C:\path\to\gesture-flow\main.py"
    ```
+   *(Note: Replace `C:\path\to\gesture-flow` with the actual folder path where you cloned the project).*
 5. Click Next, name it `GestureFlow`, and save.
 
 ---
